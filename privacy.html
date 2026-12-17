@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Night Safe — Informativa sulla privacy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.6;
+         max-width: 760px; margin: 0 auto; padding: 24px; color: #1a1a1a; background: #fff; }
+  @media (prefers-color-scheme: dark) { body { color: #e6e6e6; background: #15151b; } a { color: #9db7ff; } }
+  h1 { font-size: 1.6rem; } h2 { font-size: 1.2rem; margin-top: 2rem; }
+  code { background: rgba(127,127,127,.15); padding: 1px 5px; border-radius: 4px; }
+  .muted { opacity: .7; font-size: .9rem; }
+</style>
+</head>
+<body>
+<h1>Informativa sulla privacy — Night Safe</h1>
+<p class="muted">Ultimo aggiornamento: 17 dicembre 2026</p>
+
+<p>Night Safe è un'app di sicurezza personale pensata per aiutarti a rientrare a casa in sicurezza, avvisare
+i tuoi contatti fidati e condividere la tua posizione con persone scelte da te. Questa informativa spiega
+quali dati l'app tratta, perché, e quali sono i tuoi diritti.</p>
+
+<p><strong>Titolare del trattamento:</strong> Vittorio Barreca.<br>
+<strong>Contatto per la privacy:</strong> <a href="mailto:nightsafeglobal@gmail.com">nightsafeglobal@gmail.com</a>.</p>
+
+<h2>1. Dati trattati e dove restano</h2>
+<ul>
+  <li><strong>Dati dell'account</strong> (nome, cognome, email, telefono, PIN/password): sono salvati
+      <strong>solo in locale sul tuo dispositivo</strong>. Non vengono inviati a nessun server di Night Safe.
+      La password e il PIN sono conservati in forma cifrata (hash), non in chiaro.</li>
+  <li><strong>Contatti fidati</strong> (nome e numero che inserisci tu): salvati <strong>solo in locale</strong>.
+      I messaggi vengono inviati tramite l'app di messaggi che scegli tu (SMS/WhatsApp/Telegram/altra app):
+      è quell'app, non Night Safe, a inviarli.</li>
+  <li><strong>Posizione geografica</strong> (precisa): usata per inserire la tua posizione nel messaggio ai
+      contatti e, se attivi il <em>gruppo famiglia</em>, per condividerla con i membri del gruppo durante una
+      sessione attiva (serata, timer di arrivo, emergenza). La condivisione con il gruppo passa da Google
+      Firebase (vedi §3). Puoi disattivare la condivisione in qualsiasi momento.</li>
+  <li><strong>Fotocamera</strong>: all'attivazione dell'emergenza l'app può scattare una foto con la
+      fotocamera frontale e una con quella posteriore, per documentare la situazione. Le foto sono salvate
+      <strong>solo sul tuo telefono</strong> (e nella galleria): <strong>non vengono caricate su alcun
+      nostro server</strong>. Sei tu a inviarle, come allegato, tramite l'app di messaggistica che scegli.</li>
+  <li><strong>Prova d'emergenza audio/video</strong> (opzionale, Night Safe+): se la attivi, all'avvio
+      dell'emergenza l'app registra una breve clip (audio, oppure video di 10 secondi con audio). La clip
+      <strong>resta sul telefono</strong> e la invii <strong>tu</strong> ai tuoi contatti come allegato
+      tramite un'app di messaggistica. <strong>Non viene caricata su alcun nostro server.</strong></li>
+  <li><strong>Microfono</strong>: usato per la "chiamata finta interattiva" (riconoscimento vocale sul
+      dispositivo) e, se la attivi, per la prova d'emergenza audio/video qui sopra. La chiamata finta non
+      registra né carica alcun audio; la prova d'emergenza resta sul telefono come descritto.</li>
+  <li><strong>Backup nel cloud</strong> (opzionale, Night Safe+): se lo attivi, una copia di profilo,
+      contatti, impostazioni e baseline viene salvata su Google Firebase, sotto un ID anonimo, per
+      ritrovarla se cambi telefono (vedi §3). La puoi disattivare quando vuoi.</li>
+</ul>
+
+<h2>2. Finalità e basi giuridiche</h2>
+<ul>
+  <li>Fornire le funzioni di sicurezza che attivi tu (invio messaggi, posizione ai contatti, emergenza,
+      gruppo famiglia): esecuzione del servizio che richiedi e, per i dati particolari come la posizione in
+      emergenza, il tuo consenso e la salvaguardia di interessi vitali.</li>
+  <li>Ogni funzione che usa posizione, fotocamera o microfono è <strong>avviata manualmente da te</strong> e
+      richiede i permessi di sistema: non c'è raccolta in background all'insaputa dell'utente.</li>
+</ul>
+
+<h2>3. Servizi di terze parti</h2>
+<p>Night Safe usa <strong>Google Firebase</strong> (Google Ireland Ltd.) solo per le funzioni cloud che
+attivi tu (gruppo famiglia e backup):</p>
+<ul>
+  <li><strong>Firebase Authentication</strong> (accesso anonimo): assegna un identificativo casuale al
+      dispositivo. Non richiede né contiene i tuoi dati personali.</li>
+  <li><strong>Cloud Firestore</strong>: per il <em>gruppo famiglia</em>, conserva per i membri nome scelto,
+      posizione e orario di aggiornamento finché la condivisione è attiva; per il <em>backup</em> (opt-in)
+      conserva, sotto l'ID anonimo, una copia di profilo, contatti, impostazioni e baseline (la password
+      solo come hash), finché il backup resta attivo.</li>
+  <li>Le mappe del tracker usano <strong>OpenStreetMap</strong>; le tessere della mappa sono scaricate dai
+      relativi server pubblici.</li>
+</ul>
+<p><strong>Le foto, l'audio e il video dell'emergenza NON vengono caricati sui nostri server</strong>:
+restano sul telefono e li invii tu, come allegato, tramite l'app di messaggistica che scegli (ad es.
+WhatsApp, Telegram, Signal) o via email. <strong>Da quel momento quei contenuti sono trattati da
+quell'app e dai suoi server secondo le sue informative sulla privacy, al di fuori del nostro controllo</strong>:
+restano presso quell'app finché tu o i destinatari non li eliminate, secondo le regole del servizio che avete
+scelto. Night Safe non può accedervi, conservarli né cancellarli.</p>
+<p>Se non configuri Firebase e non attivi le funzioni cloud, nessun dato viene inviato a questi servizi.</p>
+
+<h2>4. Conservazione</h2>
+<p>I dati locali restano sul dispositivo finché usi l'app o fino a quando li cancelli (anche con
+"Ripristina tutto" nelle impostazioni o disinstallando l'app). I dati nel gruppo famiglia su Firebase
+restano finché sei nel gruppo con condivisione attiva; la copia di backup resta finché il backup è attivo e
+viene rimossa quando lo disattivi o su richiesta. Foto, audio e video dell'emergenza restano solo sul
+telefono finché non li elimini.</p>
+
+<h2>5. Condivisione dei dati</h2>
+<p>Night Safe non vende i tuoi dati e non li usa per pubblicità o profilazione. I dati sono condivisi solo con
+le persone che scegli tu (contatti fidati, membri del gruppo) e con i fornitori tecnici indicati in §3.
+Quando invii foto, audio o video tramite un'app di messaggistica, la condivisione la fai <strong>tu</strong>
+verso i destinatari e l'app che scegli: quei contenuti escono dal nostro ambito e sono poi trattati da
+quell'app secondo le sue informative, al di fuori del nostro controllo.</p>
+
+<h2>6. I tuoi diritti</h2>
+<p>Puoi accedere, correggere o cancellare i tuoi dati direttamente nell'app. Per le richieste relative ai dati
+su Firebase o per esercitare i diritti previsti dal GDPR (accesso, rettifica, cancellazione, limitazione,
+opposizione, portabilità) scrivi al contatto indicato in alto.</p>
+
+<h2>7. Minori</h2>
+<p>L'app non è destinata a minori di 16 anni senza il consenso di chi esercita la responsabilità genitoriale.</p>
+
+<h2>8. Modifiche</h2>
+<p>Eventuali modifiche a questa informativa saranno pubblicate su questa pagina con la nuova data di
+aggiornamento.</p>
+
+<p class="muted">Night Safe non è un servizio di emergenza. In caso di pericolo immediato contatta sempre il
+numero di emergenza del tuo Paese (112 nell'UE).</p>
+</body>
+</html>
