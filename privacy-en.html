@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Night Safe — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.6;
+         max-width: 760px; margin: 0 auto; padding: 24px; color: #1a1a1a; background: #fff; }
+  @media (prefers-color-scheme: dark) { body { color: #e6e6e6; background: #15151b; } a { color: #9db7ff; } }
+  h1 { font-size: 1.6rem; } h2 { font-size: 1.2rem; margin-top: 2rem; }
+  code { background: rgba(127,127,127,.15); padding: 1px 5px; border-radius: 4px; }
+  .muted { opacity: .7; font-size: .9rem; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy — Night Safe</h1>
+<p class="muted">Last updated: 17 December 2026 · <a href="privacy.html">Versione italiana</a></p>
+
+<p>Night Safe is a personal-safety app designed to help you get home safely, alert your trusted contacts
+and share your location with people you choose. This policy explains what data the app processes, why, and
+what your rights are.</p>
+
+<p><strong>Data controller:</strong> Vittorio Barreca.<br>
+<strong>Privacy contact:</strong> <a href="mailto:nightsafeglobal@gmail.com">nightsafeglobal@gmail.com</a>.</p>
+
+<h2>1. Data processed and where it stays</h2>
+<ul>
+  <li><strong>Account data</strong> (first name, last name, email, phone, PIN/password): stored
+      <strong>only locally on your device</strong>. It is not sent to any Night Safe server. The password and
+      PIN are stored in hashed form, never in clear text.</li>
+  <li><strong>Trusted contacts</strong> (name and number you enter): stored <strong>only locally</strong>.
+      Messages are sent through the messaging app you choose (SMS/WhatsApp/Telegram/other): it is that app,
+      not Night Safe, that sends them.</li>
+  <li><strong>Geographic location</strong> (precise): used to include your position in the message to your
+      contacts and, if you enable the <em>family group</em>, to share it with group members during an active
+      session (night out, arrival timer, emergency). Sharing with the group goes through Google Firebase
+      (see §3). You can turn sharing off at any time.</li>
+  <li><strong>Camera</strong>: when you trigger an emergency, the app can take a photo with the front camera
+      and one with the rear camera to document the situation. The photos are saved <strong>only on your
+      phone</strong> (and in the gallery): they are <strong>not uploaded to any of our servers</strong>. You
+      are the one who sends them, as an attachment, through the messaging app you choose.</li>
+  <li><strong>Emergency audio/video evidence</strong> (optional, Night Safe+): if you enable it, when an
+      emergency starts the app records a short clip (audio, or a 10-second video with audio). The clip
+      <strong>stays on the phone</strong> and <strong>you</strong> send it to your contacts as an attachment
+      through a messaging app. <strong>It is not uploaded to any of our servers.</strong></li>
+  <li><strong>Microphone</strong>: used for the "interactive fake call" (on-device speech recognition) and,
+      if you enable it, for the emergency audio/video evidence above. The fake call does not record or upload
+      any audio; the emergency evidence stays on the phone as described.</li>
+  <li><strong>Cloud backup</strong> (optional, Night Safe+): if you enable it, a copy of your profile,
+      contacts, settings and baseline is saved on Google Firebase under an anonymous ID, so you can recover it
+      if you change phone (see §3). You can disable it whenever you want.</li>
+</ul>
+
+<h2>2. Purposes and legal bases</h2>
+<ul>
+  <li>Providing the safety features you activate (sending messages, location to contacts, emergency, family
+      group): performance of the service you request and, for special data such as location in an emergency,
+      your consent and the protection of vital interests.</li>
+  <li>Every feature that uses location, camera or microphone is <strong>started manually by you</strong> and
+      requires system permissions: there is no background collection without the user's knowledge.</li>
+</ul>
+
+<h2>3. Third-party services</h2>
+<p>Night Safe uses <strong>Google Firebase</strong> (Google Ireland Ltd.) only for the cloud features you
+enable (family group and backup):</p>
+<ul>
+  <li><strong>Firebase Authentication</strong> (anonymous sign-in): assigns a random identifier to the
+      device. It does not require or contain your personal data.</li>
+  <li><strong>Cloud Firestore</strong>: for the <em>family group</em> it stores each member's chosen name,
+      location and update time while sharing is active; for the <em>backup</em> (opt-in) it stores, under the
+      anonymous ID, a copy of profile, contacts, settings and baseline (the password only as a hash), for as
+      long as the backup stays enabled.</li>
+  <li>The tracker maps use <strong>OpenStreetMap</strong>; map tiles are downloaded from its public servers.</li>
+</ul>
+<p><strong>Emergency photos, audio and video are NOT uploaded to our servers</strong>: they stay on the phone
+and you send them, as an attachment, through the messaging app you choose (e.g. WhatsApp, Telegram, Signal) or
+by email. <strong>From that moment those contents are handled by that app and its servers according to its own
+privacy policy, outside our control</strong>: they remain with that app until you or the recipients delete
+them, under the rules of the service you chose. Night Safe cannot access, retain or delete them.</p>
+<p><strong>Transfers outside the European Union.</strong> Google Firebase is provided by Google (Google Ireland
+Ltd.); to deliver the service Google may process data on servers located outside the European Economic Area,
+including the United States. In that case the transfer relies on the safeguards required by Articles 44 et seq.
+of the GDPR, in particular the <strong>Standard Contractual Clauses</strong> approved by the European
+Commission. Where possible, Cloud Firestore instances are configured in a European region. Details in Google's
+privacy policy (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>).</p>
+<p>If you do not configure Firebase and do not enable the cloud features, no data is sent to these services.</p>
+
+<h2>4. Retention</h2>
+<p>Local data stays on the device for as long as you use the app or until you delete it (including via "Reset
+all" in settings or by uninstalling the app). Data in the family group on Firebase stays as long as you are in
+the group with sharing active; the backup copy stays as long as the backup is enabled and is removed when you
+disable it or on request. Emergency photos, audio and video stay only on the phone until you delete them.</p>
+
+<h2>5. Data sharing</h2>
+<p>Night Safe does not sell your data and does not use it for advertising or profiling. Data is shared only
+with the people you choose (trusted contacts, group members) and with the technical providers listed in §3.
+When you send photos, audio or video through a messaging app, the sharing is done by <strong>you</strong>
+toward the recipients and the app you choose: those contents leave our scope and are then handled by that app
+according to its own policies, outside our control.</p>
+
+<h2>6. Your rights</h2>
+<p>You can access, correct or delete your data directly in the app. For requests concerning data on Firebase,
+or to exercise the rights granted by the GDPR (access, rectification, erasure, restriction, objection,
+portability), write to the contact shown above.</p>
+<p>Where a processing activity is based on your <strong>consent</strong> (e.g. sharing your location with the
+family group or cloud backup), you can <strong>withdraw it at any time</strong> by turning the relevant feature
+off in the settings, without affecting the lawfulness of processing carried out before the withdrawal.</p>
+<p>You also have the right to lodge a <strong>complaint with a supervisory authority</strong>: in Italy the
+<strong>Garante per la protezione dei dati personali</strong> (<a href="https://www.gpdp.it">www.gpdp.it</a>),
+or the authority of your country of residence, if you believe the processing of your data breaches the law.</p>
+
+<h2>7. Minors</h2>
+<p>The app is not intended for children under 16 without the consent of the holder of parental responsibility.</p>
+
+<h2>8. Changes</h2>
+<p>Any changes to this policy will be published on this page with the new update date.</p>
+
+<p class="muted">Night Safe is not an emergency service. In case of immediate danger always contact your
+country's emergency number (112 in the EU).</p>
+</body>
+</html>
