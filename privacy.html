@@ -10,7 +10,10 @@
          max-width: 760px; margin: 0 auto; padding: 24px; color: #1a1a1a; background: #fff; }
   @media (prefers-color-scheme: dark) { body { color: #e6e6e6; background: #15151b; } a { color: #9db7ff; } }
   h1 { font-size: 1.6rem; } h2 { font-size: 1.2rem; margin-top: 2rem; }
+  h3 { font-size: 1.05rem; margin-top: 1.4rem; margin-bottom: .2rem; }
   code { background: rgba(127,127,127,.15); padding: 1px 5px; border-radius: 4px; }
+  .note { padding: 10px 14px; border-radius: 10px; border: 1px solid #3EF5B5;
+          background: rgba(62,245,181,.08); font-size: .95rem; }
   .muted { opacity: .7; font-size: .9rem; }
 </style>
 </head>
@@ -115,14 +118,72 @@ della revoca.</p>
 <strong>Garante per la protezione dei dati personali</strong> (<a href="https://www.gpdp.it">www.gpdp.it</a>),
 se ritieni che il trattamento dei tuoi dati violi la normativa vigente.</p>
 
-<h2>7. Minori</h2>
+<h2 id="regioni">7. Diritti specifici per area geografica</h2>
+<p>Night Safe è disponibile a livello globale. Oltre a quanto sopra, se risiedi in una delle aree seguenti si
+applicano, per i suoi residenti, le ulteriori informazioni e i diritti qui indicati. Vai alla tua area:
+<a href="#see">UE/SEE</a> · <a href="#uk">Regno Unito</a> · <a href="#california">California (USA)</a> ·
+<a href="#brasile">Brasile</a> · <a href="#altri">Altri Paesi</a>.</p>
+<p id="regione-nota" class="note" hidden></p>
+
+<h3 id="see">Unione Europea / Spazio Economico Europeo</h3>
+<p>Il trattamento è conforme al Regolamento (UE) 2016/679 (GDPR), come descritto sopra. Autorità di controllo in
+Italia: Garante per la protezione dei dati personali (<a href="https://www.gpdp.it">www.gpdp.it</a>); puoi
+rivolgerti all'autorità del tuo Paese di residenza nel SEE.</p>
+
+<h3 id="uk">Regno Unito</h3>
+<p>Per i residenti nel Regno Unito si applicano il UK GDPR e il Data Protection Act 2018, con gli stessi diritti
+elencati sopra. Autorità di controllo: Information Commissioner's Office — ICO (<a href="https://ico.org.uk">ico.org.uk</a>).</p>
+
+<h3 id="california">California (USA)</h3>
+<p>Ai sensi del California Consumer Privacy Act (CCPA/CPRA), i residenti in California hanno diritto a: conoscere
+le categorie e le finalità dei dati personali trattati; richiederne la cancellazione o la correzione; non subire
+discriminazioni per l'esercizio di tali diritti. Categorie che possiamo trattare: identificativi (es. ID
+anonimo), dati di contatto forniti da te, geolocalizzazione (solo se attivi le relative funzioni).
+<strong>Non vendiamo e non "condividiamo" i dati personali per pubblicità comportamentale</strong> e non li
+usiamo per profilazione pubblicitaria. Per esercitare i diritti: <a href="mailto:nightsafeglobal@gmail.com">nightsafeglobal@gmail.com</a>.</p>
+
+<h3 id="brasile">Brasile</h3>
+<p>Ai sensi della Lei Geral de Proteção de Dados (LGPD), hai diritto a conferma del trattamento, accesso,
+correzione, anonimizzazione o cancellazione, portabilità e informazioni sulle condivisioni. Autorità competente:
+ANPD. Contatto: <a href="mailto:nightsafeglobal@gmail.com">nightsafeglobal@gmail.com</a>.</p>
+
+<h3 id="altri">Altri Paesi</h3>
+<p>Se risiedi in un Paese con una propria normativa sulla protezione dei dati, applichiamo i principi di questa
+informativa e diamo seguito alle richieste consentite dalla legge locale, scrivendo al contatto indicato sopra.</p>
+
+<h2>8. Minori</h2>
 <p>L'app non è destinata a minori di 16 anni senza il consenso di chi esercita la responsabilità genitoriale.</p>
 
-<h2>8. Modifiche</h2>
+<h2>9. Modifiche</h2>
 <p>Eventuali modifiche a questa informativa saranno pubblicate su questa pagina con la nuova data di
 aggiornamento.</p>
 
 <p class="muted">Night Safe non è un servizio di emergenza. In caso di pericolo immediato contatta sempre il
 numero di emergenza del tuo Paese (112 nell'UE).</p>
+
+<script>
+/* Puntatore soft: in base alla lingua/area del dispositivo suggerisce la sezione pertinente.
+   Tutte le sezioni restano comunque presenti e valide: nulla viene nascosto. */
+(function () {
+  try {
+    var loc = (navigator.language || '').toLowerCase();
+    var region = (loc.split('-')[1] || '').toLowerCase();
+    var map = { us: ['#california', 'California (USA)'], gb: ['#uk', 'Regno Unito'],
+                uk: ['#uk', 'Regno Unito'], br: ['#brasile', 'Brasile'] };
+    var eu = ['it','fr','de','es','pt','nl','be','ie','at','fi','sv','se','da','dk','pl','cs','cz',
+              'sk','hu','ro','bg','hr','sl','si','et','ee','lv','lt','lu','mt','cy','el','gr'];
+    var hit = map[region];
+    if (!hit && (eu.indexOf(region) >= 0 || eu.indexOf(loc.split('-')[0]) >= 0)) hit = ['#see', 'UE/SEE'];
+    if (hit) {
+      var el = document.getElementById('regione-nota');
+      if (el) {
+        el.innerHTML = 'In base alle impostazioni del tuo dispositivo, potrebbe interessarti la sezione: ' +
+                       '<a href="' + hit[0] + '">' + hit[1] + '</a>.';
+        el.hidden = false;
+      }
+    }
+  } catch (e) { /* no-op */ }
+})();
+</script>
 </body>
 </html>
