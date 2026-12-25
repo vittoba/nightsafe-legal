@@ -54,7 +54,7 @@ quali dati l'app tratta, perché, e quali sono i tuoi diritti.</p>
   <li><strong>Microfono</strong>: usato per la "chiamata finta interattiva" (riconoscimento vocale sul
       dispositivo) e, se la attivi, per la prova d'emergenza audio/video qui sopra. La chiamata finta non
       registra né carica alcun audio; la prova d'emergenza resta sul telefono come descritto.</li>
-  <li><strong>Backup nel cloud</strong> (opzionale, Night Safe+): se lo attivi, una copia di profilo,
+  <li><strong>Backup nel cloud</strong> (opzionale, gratuito): se lo attivi, una copia di profilo,
       contatti, impostazioni e baseline viene salvata su Google Firebase in forma <strong>cifrata</strong>,
       protetta da un <strong>codice di recupero</strong> segreto che generi tu e che solo tu conosci —
       <strong>senza account né email</strong>. Il backup è identificato da un'impronta (hash) del codice e il
@@ -92,7 +92,7 @@ attivi tu (gruppo famiglia, backup e statistiche d'uso):</p>
   <li><strong>Cloud Firestore</strong>: per il <em>gruppo famiglia</em>, conserva per i membri nome scelto,
       posizione e orario di aggiornamento finché la condivisione è attiva; per il <em>backup</em> (opt-in)
       conserva <strong>solo dati cifrati</strong>, identificati da un'impronta (hash) del tuo codice di
-      recupero, finché il backup resta attivo. L'accesso anonimo di Firebase serve unicamente a consentire la
+      recupero, finché non la cancelli. L'accesso anonimo di Firebase serve unicamente a consentire la
       scrittura e lettura del backup secondo le regole di sicurezza; <strong>il contenuto è cifrato con una
       chiave derivata dal tuo codice e non è leggibile da Night Safe</strong>.</li>
   <li><strong>Google Analytics per Firebase</strong> (solo se accetti le statistiche d'uso): riceve i conteggi
@@ -124,8 +124,8 @@ regione europea. Dettagli nell'informativa sulla privacy di Google (<a href="htt
 il backup cifrato nel cloud, la tua presenza nel gruppo famiglia e le registrazioni d'emergenza sul telefono.
 Esiste inoltre <strong>"Elimina i miei dati dal cloud"</strong> per rimuovere i soli dati online mantenendo
 l'app sul telefono. I dati nel gruppo famiglia su Firebase restano finché sei nel gruppo con condivisione
-attiva; la copia di backup cifrata resta finché il backup è attivo e viene rimossa quando lo disattivi, con
-"Elimina…" o su richiesta. Foto, audio e video dell'emergenza restano solo sul telefono finché non li elimini
+attiva; se disattivi il backup non vengono più salvate copie nuove, ma l'ultima copia cifrata resta finché non la
+cancelli con "Elimina i miei dati dal cloud" o "Elimina tutti i dati". Foto, audio e video dell'emergenza restano solo sul telefono finché non li elimini
 (o finché non usi "Elimina tutti i dati"). Disinstallando l'app, tutti i dati locali vengono rimossi.</p>
 <p>Le statistiche d'uso legate al codice dell'installazione restano su Google Analytics per un massimo di 14 mesi.
 Se togli il consenso (Opzioni → Privacy) l'invio si ferma e il codice viene cancellato dal telefono, quindi i dati

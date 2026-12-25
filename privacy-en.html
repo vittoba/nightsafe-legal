@@ -54,7 +54,7 @@ what your rights are.</p>
   <li><strong>Microphone</strong>: used for the "interactive fake call" (on-device speech recognition) and,
       if you enable it, for the emergency audio/video evidence above. The fake call does not record or upload
       any audio; the emergency evidence stays on the phone as described.</li>
-  <li><strong>Cloud backup</strong> (optional, Night Safe+): if you enable it, a copy of your profile,
+  <li><strong>Cloud backup</strong> (optional, free): if you enable it, a copy of your profile,
       contacts, settings and baseline is saved on Google Firebase in <strong>encrypted</strong> form, protected
       by a secret <strong>recovery code</strong> you generate and only you know — <strong>with no account or
       email</strong>. The backup is identified by a fingerprint (hash) of the code, and its content is encrypted
@@ -89,8 +89,8 @@ enable (family group, backup and usage statistics):</p>
       device. It does not require or contain your personal data.</li>
   <li><strong>Cloud Firestore</strong>: for the <em>family group</em> it stores each member's chosen name,
       location and update time while sharing is active; for the <em>backup</em> (opt-in) it stores
-      <strong>encrypted data only</strong>, identified by a fingerprint (hash) of your recovery code, for as
-      long as the backup stays enabled. Firebase anonymous sign-in is used solely to allow reading and writing
+      <strong>encrypted data only</strong>, identified by a fingerprint (hash) of your recovery code, until
+      you delete it. Firebase anonymous sign-in is used solely to allow reading and writing
       the backup under the security rules; <strong>the content is encrypted with a key derived from your code
       and cannot be read by Night Safe</strong>.</li>
   <li><strong>Google Analytics for Firebase</strong> (only if you agree to usage statistics): receives the counts
@@ -119,9 +119,9 @@ privacy policy (<a href="https://policies.google.com/privacy">policies.google.co
 <strong>"Delete all data"</strong> in settings you reset the app and this <strong>also</strong> deletes the
 encrypted cloud backup, your presence in the family group and the emergency recordings on the phone. There is
 also <strong>"Delete my cloud data"</strong> to remove just the online data while keeping the app on your
-phone. Data in the family group on Firebase stays as long as you are in the group with sharing active; the
-encrypted backup copy stays as long as the backup is enabled and is removed when you disable it, via "Delete…"
-or on request. Emergency photos, audio and video stay only on the phone until you delete them (or until you use
+phone. Data in the family group on Firebase stays as long as you are in the group with sharing active; if you
+disable the backup, no new copies are saved, but the last encrypted copy stays until you delete it with
+"Delete my cloud data" or "Delete all data". Emergency photos, audio and video stay only on the phone until you delete them (or until you use
 "Delete all data"). Uninstalling the app removes all local data.</p>
 <p>Usage statistics tied to the installation code stay on Google Analytics for up to 14 months. If you withdraw consent
 (Settings → Privacy), sending stops and the code is deleted from the phone, so data already sent is no longer
